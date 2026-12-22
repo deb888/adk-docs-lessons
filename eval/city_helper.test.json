@@ -1,0 +1,47 @@
+{
+  "eval_set_id": "city_helper_set",
+  "name": "City helper checks",
+  "description": "Unit tests for the lesson 2 city helper agent.",
+  "eval_cases": [
+    {
+      "eval_id": "time_in_melbourne",
+      "conversation": [
+        {
+          "invocation_id": "inv-001",
+          "user_content": {
+            "parts": [
+              {
+                "text": "What time is it in Melbourne?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "The time in Melbourne is"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "get_current_time",
+                "args": {
+                  "city": "Melbourne"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "city_helper",
+        "user_id": "test_user",
+        "state": {}
+      }
+    }
+  ]
+}

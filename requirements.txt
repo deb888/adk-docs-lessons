@@ -1,0 +1,7 @@
+# Google ADK lessons — install these first.
+# The [extensions] extra brings in LiteLLM, which is what lets ADK talk to Groq.
+# The [db] extra brings in SQLAlchemy for the database session service.
+google-adk[extensions,db]>=2.17.1
+jupyter
+nbformat
+mcp>=2
